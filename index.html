@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Thiago Dev - Ruta Profesional</title>
+    <style>
+        body { background-color: #0d1117; color: white; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        #inicio { height: 100vh; display: flex; justify-content: center; align-items: center; flex-direction: column; background: #000; }
+        .cuadro-rosa { border: 6px solid #ff0055; padding: 50px; border-radius: 40px; box-shadow: 0 0 50px #ff0055; text-align: center; }
+        .btn-rosa { margin-top: 30px; padding: 20px 50px; font-size: 1.5rem; background: #ff0055; color: white; border: none; border-radius: 15px; cursor: pointer; font-weight: bold; }
+        #guia { display: none; padding: 60px 20px; flex-direction: column; align-items: center; }
+        .tarjeta { background: #161b22; border: 1px solid #30363d; border-radius: 20px; padding: 30px; margin-bottom: 25px; max-width: 800px; width: 95%; border-left: 10px solid #ff0055; }
+        h2 { color: #58a6ff; font-size: 1.8rem; margin-top: 0; }
+        p { color: #c9d1d9; line-height: 1.8; font-size: 1.1rem; }
+        .btn-discord { background: #5865F2; color: white; padding: 20px 40px; border-radius: 15px; text-decoration: none; font-weight: bold; font-size: 1.3rem; margin: 30px 0; display: inline-block; }
+    </style>
+</head>
+<body>
+
+    <div id="inicio">
+        <div class="cuadro-rosa">
+            <h1>THIAGO DEV</h1>
+            <p>GUÍA MAESTRA PARA PROGRAMADORES</p>
+            <button class="btn-rosa" onclick="entrar()">PROBAR BOTÓN</button>
+        </div>
+    </div>
+
+    <div id="guia">
+        <h1 style="color: #ff0055; font-size: 2.5rem; margin-bottom: 40px;">🚀 PASOS LARGOS PARA SER UN DEV PRO</h1>
+        <div class="tarjeta"><h2>01. Curiosidad</h2><p>Un Dev no solo copia código, entiende qué hace cada símbolo. Tenés que preguntarte "¿Por qué esto funciona?". La curiosidad es lo que te va a permitir resolver problemas cuando nadie más sepa qué hacer.</p></div>
+        <div class="tarjeta"><h2>02. VS Code</h2><p>Tu editor es tu taller. Aprendé a usar extensiones, temas que no te cansen la vista y los atajos de teclado. Un programador que no usa el mouse es 10 veces más rápido.</p></div>
+        <div class="tarjeta"><h2>03. HTML5</h2><p>HTML es la base de todo. Si el esqueleto está mal, el cuerpo se cae. Aprendé a usar etiquetas semánticas como section y article. Google premia a las páginas bien ordenadas.</p></div>
+        <div class="tarjeta"><h2>04. CSS3</h2><p>El diseño es lo que atrae a la gente. Tenés que dominar Flexbox y CSS Grid para mover los elementos como quieras. No te olvides del Box Model para entender márgenes.</p></div>
+        <div class="tarjeta"><h2>05. Lógica</h2><p>Antes de escribir código, aprendé a pensar soluciones. La lógica es como una receta. Si podés dividir un problema gigante en 10 chiquitos, ya ganaste.</p></div>
+        <div class="tarjeta"><h2>06. JavaScript</h2><p>Es el cerebro. Gracias a JS, el botón rosa que tocaste recién pudo ocultar el inicio y mostrar esto. Aprendé variables, arreglos y cómo manipular el DOM.</p></div>
+        <div class="tarjeta"><h2>07. Google</h2><p>Nadie sabe todo. El 50% del trabajo es saber buscar. Si te sale un error, copialo y buscalo. Alguien en el mundo ya dejó la solución escrita.</p></div>
+        <div class="tarjeta"><h2>08. Git</h2><p>Git es tu máquina del tiempo. Si rompés el código, Git te permite volver atrás con un comando. GitHub es donde subís tus proyectos para que el mundo los vea.</p></div>
+        <div class="tarjeta"><h2>09. Responsive</h2><p>Hoy se navega desde el celular. Tu página debe adaptarse a pantallas chicas. Aprendé Media Queries para que tu diseño sea fluido en cualquier dispositivo.</p></div>
+        <div class="tarjeta"><h2>10. Inglés</h2><p>Toda la documentación está en inglés. No hace falta ser bilingüe, pero entender palabras clave te permite trabajar para empresas de afuera y ganar mejor.</p></div>
+        <div class="tarjeta"><h2>11. Portfolio</h2><p>No solo veas videos, ¡hacé cosas! Esta página es un proyecto real. Un portfolio con proyectos terminados vale más que 10 diplomas de cursos.</p></div>
+        <div class="tarjeta"><h2>12. Comunidad</h2><p>La programación se aprende rompiendo y arreglando. Unite a comunidades en Discord para compartir tus dudas y logros. La constancia le gana al talento siempre.</p></div>
+        
+        <a href="https://discord.gg/S7U5vGrFXp" target="_blank" class="btn-discord">🎮 UNITE A MI DISCORD</a>
+        <br>
+        <button onclick="location.reload()" style="background:#333; color:white; border:none; padding:15px; border-radius:10px; cursor:pointer;">← VOLVER</button>
+    </div>
+
+    <script>
+        function entrar() {
+            document.getElementById('inicio').style.display = 'none';
+            document.getElementById('guia').style.display = 'flex';
+            window.scrollTo(0,0);
+        }
+    </script>
+</body>
+</html>
